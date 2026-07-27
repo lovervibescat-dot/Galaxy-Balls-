@@ -1,0 +1,10 @@
+{
+  "short_name": "Galaxy Balls",
+  "name": "Galaxy Balls Endless Runner",
+  "icons": [],
+  "start_url": "/",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "display": "standalone",
+  "orientation": "any"
+}

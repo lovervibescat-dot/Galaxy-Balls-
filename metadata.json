@@ -1,0 +1,6 @@
+{
+  "name": "Galaxy Balls",
+  "description": "An endless galactic 3D runner game featuring rolling space balls, neon tracks, obstacles, coins, diamonds, and ball customizer shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
